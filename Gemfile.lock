@@ -1,8 +1,10 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    Ascii85 (2.0.1)
-    RedCloth (4.3.4)
+    Ascii85 (3.0.0)
+    RedCloth (4.4.0)
+    RedCloth (4.4.0-arm64-darwin)
+    RedCloth (4.4.0-x86_64-linux-gnu)
     action_text-trix (2.1.19)
       railties
     actioncable (8.1.4.1)
@@ -85,7 +87,7 @@ GEM
     annotaterb (4.26.0)
       activerecord (>= 6.0.0)
       activesupport (>= 6.0.0)
-    anthropic (2.17.0)
+    anthropic (2.25.0)
       base64 (~> 0.1)
       connection_pool (>= 2, < 4)
       opentelemetry-api (>= 1.2.4, < 2)
@@ -102,7 +104,7 @@ GEM
       smart_properties
     bigdecimal (3.3.1)
     bindex (0.8.1)
-    bootsnap (1.26.2)
+    bootsnap (1.27.1)
       msgpack (~> 1.5)
     brakeman (7.0.0)
       racc
@@ -119,22 +121,22 @@ GEM
     childprocess (5.1.0)
       logger (~> 1.5)
     coderay (1.1.3)
-    commonmarker (3.0.0)
+    commonmarker (3.1.0)
       rb_sys (~> 0.9)
-    commonmarker (3.0.0-aarch64-linux)
-    commonmarker (3.0.0-aarch64-linux-musl)
-    commonmarker (3.0.0-arm-linux-gnu)
-    commonmarker (3.0.0-arm-linux-musl)
-    commonmarker (3.0.0-arm64-darwin)
-    commonmarker (3.0.0-x86_64-darwin)
-    commonmarker (3.0.0-x86_64-linux)
-    commonmarker (3.0.0-x86_64-linux-musl)
+    commonmarker (3.1.0-aarch64-linux)
+    commonmarker (3.1.0-aarch64-linux-musl)
+    commonmarker (3.1.0-arm-linux-gnu)
+    commonmarker (3.1.0-arm-linux-musl)
+    commonmarker (3.1.0-arm64-darwin)
+    commonmarker (3.1.0-x86_64-darwin)
+    commonmarker (3.1.0-x86_64-linux)
+    commonmarker (3.1.0-x86_64-linux-musl)
     concurrent-ruby (1.3.8)
     connection_pool (3.0.3)
     countries (8.1.0)
       unaccent (~> 0.3)
-    crass (1.0.8)
-    csv (3.3.7)
+    crass (1.0.10)
+    csv (3.4.0)
     database_cleaner-active_record (2.2.2)
       activerecord (>= 5.a)
       database_cleaner-core (~> 2.0)
@@ -154,8 +156,8 @@ GEM
     dotenv-rails (3.2.0)
       dotenv (= 3.2.0)
       railties (>= 6.1)
-    drb (2.2.3)
-    erb (6.0.7)
+    drb (2.3.2)
+    erb (6.1.0)
     erb_lint (0.9.0)
       activesupport
       better_html (>= 2.0.1)
@@ -174,7 +176,7 @@ GEM
       railties (>= 6.1.0)
     faker (3.8.0)
       i18n (>= 1.8.11, < 2)
-    faraday (2.15.1)
+    faraday (2.17.0)
       faraday-net_http (>= 2.0, < 3.6)
       json
       logger
@@ -196,10 +198,9 @@ GEM
       base64 (~> 0.2)
       faraday (>= 1.0, < 3.a)
     google-logging-utils (0.2.2)
-    google-protobuf (4.36.2)
-      bigdecimal
+    google-protobuf (4.37.1)
       rake (~> 13.3)
-    googleauth (1.17.9)
+    googleauth (1.18.0)
       faraday (>= 1.0, < 3.a)
       google-cloud-env (~> 2.2)
       google-logging-utils (~> 0.1)
@@ -224,11 +225,11 @@ GEM
       rspec (>= 2.99.0, < 4.0)
     hana (1.3.7)
     hashery (2.2.2)
-    highline (3.1.2)
+    highline (3.1.4)
       reline
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
-    i18n-tasks (1.2.1)
+    i18n-tasks (1.3.0)
       activesupport (>= 4.0.2)
       ast (>= 2.1.0)
       erubi
@@ -239,13 +240,13 @@ GEM
       rails-i18n
       rainbow (>= 2.2.2, < 4.0)
       ruby-progressbar (~> 1.8, >= 1.8.1)
-      terminal-table (>= 1.5.1)
-    image_processing (2.2.2)
+      unicode-display_width (>= 1.1, < 4)
+    image_processing (2.3.1)
     importmap-rails (2.2.3)
       actionpack (>= 6.0.0)
       activesupport (>= 6.0.0)
       railties (>= 6.0.0)
-    io-console (0.9.5)
+    io-console (0.9.6)
     irb (1.19.0)
       pp (>= 0.6.0)
       prism (>= 1.3.0)
@@ -257,7 +258,7 @@ GEM
       hana (~> 1.3)
       regexp_parser (~> 2.0)
       simpleidn (~> 0.2)
-    jwt (3.4.0)
+    jwt (3.5.0)
       base64
     language_server-protocol (3.17.0.6)
     launchy (3.1.1)
@@ -286,10 +287,10 @@ GEM
       net-smtp
     marcel (1.2.1)
     matrix (0.4.3)
-    mcp (1.13.0)
+    mcp (1.14.0)
       json_schemer (>= 2.4)
     method_source (1.1.0)
-    mini_magick (5.4.0)
+    mini_magick (5.4.1)
       logger
     mini_mime (1.1.5)
     mini_portile2 (2.8.9)
@@ -306,12 +307,12 @@ GEM
       railties (>= 7.1)
       stimulus-rails
       turbo-rails
-    msgpack (1.8.7)
+    msgpack (1.8.8)
     multipart-post (2.4.1)
-    neighbor (1.2.0)
+    neighbor (1.2.1)
       activerecord (>= 7.2)
     nenv (0.3.0)
-    net-http (0.10.0)
+    net-http (0.11.1)
       net-protocol (>= 0.3.0)
       uri (>= 0.11.1)
     net-imap (0.6.8)
@@ -323,30 +324,30 @@ GEM
       timeout
     net-smtp (0.5.2)
       net-protocol
-    nio4r (2.7.5)
-    nokogiri (1.19.7)
+    nio4r (2.8.1)
+    nokogiri (1.20.0)
       mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
-    nokogiri (1.19.7-aarch64-linux-gnu)
+    nokogiri (1.20.0-aarch64-linux-gnu)
       racc (~> 1.4)
-    nokogiri (1.19.7-aarch64-linux-musl)
+    nokogiri (1.20.0-aarch64-linux-musl)
       racc (~> 1.4)
-    nokogiri (1.19.7-arm-linux-gnu)
+    nokogiri (1.20.0-arm-linux-gnu)
       racc (~> 1.4)
-    nokogiri (1.19.7-arm-linux-musl)
+    nokogiri (1.20.0-arm-linux-musl)
       racc (~> 1.4)
-    nokogiri (1.19.7-arm64-darwin)
+    nokogiri (1.20.0-arm64-darwin)
       racc (~> 1.4)
-    nokogiri (1.19.7-x86_64-darwin)
+    nokogiri (1.20.0-x86_64-darwin)
       racc (~> 1.4)
-    nokogiri (1.19.7-x86_64-linux-gnu)
+    nokogiri (1.20.0-x86_64-linux-gnu)
       racc (~> 1.4)
-    nokogiri (1.19.7-x86_64-linux-musl)
+    nokogiri (1.20.0-x86_64-linux-musl)
       racc (~> 1.4)
     notiffany (0.1.3)
       nenv (~> 0.1)
       shellany (~> 0.0)
-    opentelemetry-api (1.11.1)
+    opentelemetry-api (1.12.0)
       logger
     oppen (1.0.0)
     orm_adapter (0.5.0)
@@ -356,18 +357,18 @@ GEM
     parser (3.3.14.0)
       ast (~> 2.4.1)
       racc
-    pdf-reader (2.16.0)
-      Ascii85 (>= 1.0, < 3.0, != 2.0.0)
+    pdf-reader (2.17.0)
+      Ascii85 (>= 1.0, < 4.0, != 2.0.0)
       afm (>= 0.2.1, < 2)
       hashery (~> 2.0)
       ttfunk
-    pg (1.7.0)
-    pg (1.7.0-aarch64-linux)
-    pg (1.7.0-aarch64-linux-musl)
-    pg (1.7.0-arm64-darwin)
-    pg (1.7.0-x86_64-darwin)
-    pg (1.7.0-x86_64-linux)
-    pg (1.7.0-x86_64-linux-musl)
+    pg (1.7.1)
+    pg (1.7.1-aarch64-linux)
+    pg (1.7.1-aarch64-linux-musl)
+    pg (1.7.1-arm64-darwin)
+    pg (1.7.1-x86_64-darwin)
+    pg (1.7.1-x86_64-linux)
+    pg (1.7.1-x86_64-linux-musl)
     pg_query (6.2.5)
       google-protobuf (>= 4.34.0)
     pg_search (2.4.0)
@@ -376,16 +377,16 @@ GEM
     pp (0.6.4)
       prettyprint
     prettyprint (0.2.1)
-    prism (2.1.0)
-    prism (2.1.0-aarch64-linux-gnu)
-    prism (2.1.0-aarch64-linux-musl)
-    prism (2.1.0-arm-linux-gnu)
-    prism (2.1.0-arm-linux-musl)
-    prism (2.1.0-arm64-darwin)
-    prism (2.1.0-x86_64-darwin)
-    prism (2.1.0-x86_64-linux-gnu)
-    prism (2.1.0-x86_64-linux-musl)
-    prosopite (2.5.0)
+    prism (2.3.0)
+    prism (2.3.0-aarch64-linux-gnu)
+    prism (2.3.0-aarch64-linux-musl)
+    prism (2.3.0-arm-linux-gnu)
+    prism (2.3.0-arm-linux-musl)
+    prism (2.3.0-arm64-darwin)
+    prism (2.3.0-x86_64-darwin)
+    prism (2.3.0-x86_64-linux-gnu)
+    prism (2.3.0-x86_64-linux-musl)
+    prosopite (2.6.1)
       activerecord (>= 6.1)
       railties (>= 6.1)
     pry (0.16.1)
@@ -396,7 +397,7 @@ GEM
       pry (>= 0.13.0)
     pstore (0.3.0)
     public_suffix (7.1.0)
-    puma (8.1.4)
+    puma (8.2.1)
       nio4r (~> 2.0)
     pundit (2.5.2)
       activesupport (>= 3.0.0)
@@ -442,7 +443,7 @@ GEM
     rails-html-sanitizer (1.7.2)
       loofah (~> 2.25, >= 2.25.3)
       nokogiri (>= 1.15.7, != 1.16.7, != 1.16.6, != 1.16.5, != 1.16.4, != 1.16.3, != 1.16.2, != 1.16.1, != 1.16.0.rc1, != 1.16.0)
-    rails-i18n (8.1.0)
+    rails-i18n (8.1.2)
       i18n (>= 0.7, < 2)
       railties (>= 8.0.0, < 9)
     railties (8.1.4.1)
@@ -462,11 +463,11 @@ GEM
       ffi (~> 1.0)
     rb_sys (0.9.130)
       rake-compiler-dock (= 1.12.0)
-    rbs (4.2.0)
+    rbs (4.4.1)
       logger
       prism (>= 1.6.0)
       tsort
-    rdoc (8.1.0)
+    rdoc (8.2.0)
       erb
       prism (>= 1.6.0)
       rbs (>= 4.0.0)
@@ -476,9 +477,9 @@ GEM
       redis-client (= 0.31.0)
     redis-client (0.31.0)
       connection_pool
-    regexp_parser (2.13.4)
-    reline (0.7.0)
-      io-console (~> 0.5)
+    regexp_parser (2.14.0)
+    reline (0.8.0)
+      io-console (~> 0.9)
     responders (3.1.1)
       actionpack (>= 5.2)
       railties (>= 5.2)
@@ -499,7 +500,7 @@ GEM
     rspec-mocks (3.13.9)
       diff-lcs (>= 1.2.0, < 2.0)
       rspec-support (~> 3.13.0)
-    rspec-rails (8.1.0)
+    rspec-rails (8.1.2)
       actionpack (>= 7.2)
       activesupport (>= 7.2)
       railties (>= 7.2)
@@ -583,9 +584,9 @@ GEM
       oppen (~> 1.0)
       sorbet-runtime
       zeitwerk
-    rubyzip (3.7.1)
+    rubyzip (3.9.0)
     securerandom (0.4.1)
-    selenium-webdriver (4.54.0)
+    selenium-webdriver (4.55.0)
       base64 (~> 0.2)
       logger (~> 1.4)
       rubyzip (>= 1.2.2, < 4.0)
@@ -593,11 +594,11 @@ GEM
     shellany (0.0.1)
     shoulda-matchers (8.0.1)
       activesupport (>= 7.2)
-    signet (0.22.2)
+    signet (0.22.6)
       addressable (~> 2.8)
       faraday (>= 0.17.5, < 3.a)
-      jwt (>= 1.5, < 4.0)
-    simplecov (1.3.2)
+      jwt (>= 2.2.2, < 4.0)
+    simplecov (1.3.3)
     simpleidn (0.3.0)
     smart_properties (1.17.0)
     solid_queue (1.7.2)
@@ -629,8 +630,6 @@ GEM
     tailwindcss-ruby (3.4.19-arm64-darwin)
     tailwindcss-ruby (3.4.19-x86_64-darwin)
     tailwindcss-ruby (3.4.19-x86_64-linux)
-    terminal-table (4.0.0)
-      unicode-display_width (>= 1.1.1, < 4)
     thor (1.5.0)
     timeout (0.6.1)
     tsort (0.2.0)
@@ -645,7 +644,7 @@ GEM
     unicode-display_width (3.3.0)
       unicode-emoji (~> 4.3)
     unicode-emoji (4.3.0)
-    uri (1.1.2)
+    uri (1.1.4)
     useragent (0.16.11)
     valvat (2.0.1)
       rexml (>= 3.3.6, < 4.0.0)
@@ -667,7 +666,7 @@ GEM
     whatlanguage (1.0.6)
     xpath (3.2.0)
       nokogiri (~> 1.8)
-    zeitwerk (2.8.3)
+    zeitwerk (2.8.4)
 
 PLATFORMS
   aarch64-linux
@@ -684,14 +683,14 @@ PLATFORMS
   x86_64-linux-musl
 
 DEPENDENCIES
-  RedCloth (~> 4.3)
+  RedCloth (~> 4.4)
   acts_as_tenant (~> 1.0)
   annotaterb
-  anthropic (~> 2.17)
+  anthropic (~> 2.25)
   bootsnap
   brakeman (= 7.0.0)
   capybara (~> 3.40)
-  commonmarker (~> 3.0)
+  commonmarker (~> 3.1)
   countries
   csv
   database_cleaner-active_record (~> 2.2)
@@ -705,24 +704,24 @@ DEPENDENCIES
   ffi
   foreman
   google-protobuf
-  googleauth (~> 1.17)
+  googleauth (~> 1.18)
   guard
   guard-rspec
   i18n-tasks
-  image_processing (~> 2.2)
+  image_processing (~> 2.3)
   importmap-rails
   json (~> 2.21)
   letter_opener
   lexxy (= 0.9.18)
-  mcp (~> 1.13)
+  mcp (~> 1.14)
   mini_magick
   minitest (~> 6.1)
   mission_control-jobs
   neighbor
-  net-http (~> 0.10.0)
+  net-http (~> 0.11.1)
   ostruct
   parser (~> 3.3)
-  pdf-reader (~> 2.16.0)
+  pdf-reader (~> 2.17.0)
   pg (~> 1.7)
   pg_query
   pg_search
@@ -738,14 +737,14 @@ DEPENDENCIES
   redis (~> 6.1)
   reverse_markdown
   rouge
-  rspec-rails (~> 8.1.0)
+  rspec-rails (~> 8.1.2)
   rtf (~> 0.3.3)
   rubocop
   rubocop-rails-omakase
   ruby-openai (~> 8.3)
   ruby-vips (~> 2.3)
   ruby_tree_sitter (~> 2.1)
-  rubyzip (~> 3.7)
+  rubyzip (~> 3.9)
   selenium-webdriver
   shoulda-matchers
   simplecov
