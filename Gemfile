@@ -21,7 +21,7 @@ gem 'turbo-rails'               # Hotwire's SPA-like page accelerator
 gem 'tailwindcss-rails', '~> 3.3.2'
 gem 'tailwindcss-ruby', '< 4'
 # gem 'sassc-rails'               # SassC for asset pipeline - temporarily disabled due to build issues
-gem 'commonmarker', '~> 3.0'    # GFM-Markdown → HTML (comrak/Rust, GFM-nativ) für den Wiki-Rückweg
+gem 'commonmarker', '~> 3.1'    # GFM-Markdown → HTML (comrak/Rust, GFM-nativ) für den Wiki-Rückweg
 gem 'diff-lcs', '~> 1.6'        # Line diff for Wiki note version history (prod: was test-only transitive)
 # lexxy is held at 0.9.18: 0.9.33 turns the guard against foreign hosts red
 # (no_runtime_cdn_guard_spec; a comment in its script quotes an image address of Google's
@@ -48,7 +48,7 @@ gem 'ffi', require: false, force_ruby_platform: true
 # Miscellaneous
 gem 'csv' # CSV exports; no longer a default gem in Ruby 3.4
 gem 'ostruct' # Admin activity presenters; no longer a default gem in Ruby 4.0
-gem 'RedCloth', '~> 4.3' # Textile-to-HTML conversion library
+gem 'RedCloth', '~> 4.4' # Textile-to-HTML conversion library
 # gem 'tzinfo-data', platforms: %i[windows jruby mswin mingw] # Time zone data for Windows
 
 # Performance
@@ -66,7 +66,7 @@ gem 'countries' # ISO-3166 countries + subdivisions; feeds Accounts::BillingRule
 gem 'valvat'
 
 # File processing
-gem 'rubyzip', '~> 3.7' # ZIP file handling; >= 3.4.0 closes CVE-2026-85396 (path traversal in Entry#extract)
+gem 'rubyzip', '~> 3.9' # ZIP file handling; >= 3.4.0 closes CVE-2026-85396 (path traversal in Entry#extract)
 
 # Development and test groups
 group :development, :test do
@@ -98,7 +98,7 @@ group :test do
   gem 'database_cleaner-active_record', '~> 2.2' # Clean database between tests
   gem 'factory_bot_rails', '~> 6.5.1' # Optional, for factories
   gem 'faker', '~> 3.8' # Faker for generating test data
-  gem 'rspec-rails', '~> 8.1.0'
+  gem 'rspec-rails', '~> 8.1.2'
   gem 'selenium-webdriver' # WebDriver for Capybara
   gem 'shoulda-matchers'
   gem 'simplecov', require: false # Test coverage reports
@@ -109,25 +109,25 @@ end
 # tenant_mismatch. Dependabot ignores it from 2 on.
 gem 'acts_as_tenant', '~> 1.0'  # Multi-tenancy support for Rails
 gem 'annotaterb'
-gem 'anthropic', '~> 2.17'      # Anthropic Claude API wrapper (official)
-gem 'googleauth', '~> 1.17'     # Service-account OAuth2 token mint for Vertex AI (pure Ruby, no google-cloud SDK)
-gem 'mcp', '~> 1.13'            # Official Model Context Protocol SDK (MCP server, Claude Code -> Lalabase)
+gem 'anthropic', '~> 2.25'      # Anthropic Claude API wrapper (official)
+gem 'googleauth', '~> 1.18'     # Service-account OAuth2 token mint for Vertex AI (pure Ruby, no google-cloud SDK)
+gem 'mcp', '~> 1.14'            # Official Model Context Protocol SDK (MCP server, Claude Code -> Lalabase)
 gem 'parser', '~> 3.3'          # Ruby AST parser (M6 — Layer-1 code symbol extraction)
 gem 'pry-rails'                 # Enhanced Rails console with Pry
 gem 'ruby-openai', '~> 8.3'     # OpenAI API wrapper
 # Lalabase::Llm::PublicEndpointAdapter takes over Net::HTTP#timeouted_connect, which
 # 0.6.0 does not have; the adapter refuses to load without it. Ruby 4.0.7 ships 0.9.1;
 # the adapter spec is green on 0.10. A newer line is fine once it is green there too.
-gem 'net-http', '~> 0.10.0'
+gem 'net-http', '~> 0.11.1'
 gem 'ruby_tree_sitter', '~> 2.1' # TypeScript/JS AST parser (M10 — Layer-1). Precompiled multi-platform runtime; grammar (.so/.dylib) built from vendored C sources.
 
 # Text extraction
 gem 'docx', '~> 0.13.3' # For text extraction from .docx files; 0.10.1+ accepts rubyzip 3
 gem 'neighbor'
-gem 'pdf-reader', '~> 2.16.0' # For PDF text extraction
+gem 'pdf-reader', '~> 2.17.0' # For PDF text extraction
 gem 'rtf', '~> 0.3.3' # For RTF file support, if desired
 
-gem 'image_processing', '~> 2.2' # active storage & active text
+gem 'image_processing', '~> 2.3' # active storage & active text
 gem 'mini_magick' # image processing, shrinking images
 gem 'mission_control-jobs' # Job queue monitoring interface for Solid Queue
 gem 'pundit', '~> 2.5'
